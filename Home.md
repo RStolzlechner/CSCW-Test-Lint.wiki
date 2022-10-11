@@ -4,3 +4,4 @@
 1. [Vue.js Integration-Testing](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Vue-js-Integration-Testing)
 1. [Einführung: Linter](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Einfuehrung-Linter)
 1. [Vue.js: Linter](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Vue-js-Linter)
+1. [Continious Integration](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Continious-Integration)
