@@ -1,3 +1,4 @@
 1. [Einführung: Test-Frameworks](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Einfuehrung-Test-Frameworks)
 1. [Testarten](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Testarten)
+1. [Vue.js Unit-Testing](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Testarten)
 
