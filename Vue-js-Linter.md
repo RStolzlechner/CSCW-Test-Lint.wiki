@@ -15,6 +15,7 @@
 ### Config-File
 ![image](https://user-images.githubusercontent.com/41897704/195976888-c9f0ae80-183a-458c-950b-a431d4380027.png)
 
+https://prettier.io/docs/en/options.html
 
 ## EsLint
 
