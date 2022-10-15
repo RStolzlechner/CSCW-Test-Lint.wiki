@@ -12,6 +12,8 @@
 ### Nachher
 ![image](https://user-images.githubusercontent.com/41897704/195976795-e9b1b832-06e3-47f5-b798-03ea6ad8da0a.png)
 
+### Config-File
+![image](https://user-images.githubusercontent.com/41897704/195976888-c9f0ae80-183a-458c-950b-a431d4380027.png)
 
 
 ## EsLint
