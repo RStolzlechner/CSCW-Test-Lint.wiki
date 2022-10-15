@@ -5,3 +5,5 @@
 1. [Einführung: Linter](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Einfuehrung-Linter) @RStolzlechner
 1. [Vue.js: Linter](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Vue-js-Linter) @RStolzlechner
 1. [Continious Integration](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Continious-Integration) @RStolzlechner || @Lex3r
+
+[Quellenverzeichnis](https://github.com/RStolzlechner/CSCW-Test-Lint/wiki/Quellenverzeichnis)
